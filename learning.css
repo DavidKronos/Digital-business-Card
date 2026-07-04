@@ -1,0 +1,23 @@
+h1{
+    color: rgb(40, 163, 163);
+}
+
+#myFirstID{
+    color: rgb(226, 255, 5);
+    background-color: rgb(255, 35, 35);
+    text-decoration: underline;
+    text-transform: capitalize;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    font-size: larger;
+    line-height: 1.5;
+    margin: 50px;
+    padding: 50px;
+    border: 5px solid #0013a4;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.myFirstClass{
+    color: rgb(0, 179, 255);
+}
